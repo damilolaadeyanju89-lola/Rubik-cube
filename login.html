@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | LOLAJANE</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(circle at 30% 20%, #17338f 0%, #0b1f66 45%, #050814 100%);
+        font-family: system-ui, sans-serif;
+        color: #e6fbff;
+      }
+      .card {
+        width: min(92vw, 360px);
+        padding: 24px;
+        border: 1px solid rgba(0, 229, 255, 0.45);
+        border-radius: 16px;
+        background: rgba(6, 16, 52, 0.7);
+        box-shadow: 0 0 24px rgba(0, 229, 255, 0.2);
+      }
+      h1 {
+        margin: 0 0 16px;
+        font-size: 20px;
+        letter-spacing: 0.08em;
+        color: #00e5ff;
+      }
+      label { display: block; margin: 10px 0 6px; font-size: 12px; letter-spacing: 0.06em; }
+      input {
+        width: 100%;
+        padding: 10px 12px;
+        border-radius: 10px;
+        border: 1px solid rgba(0, 229, 255, 0.35);
+        background: rgba(0, 0, 0, 0.2);
+        color: #e6fbff;
+      }
+      .forgot-link {
+        display: block;
+        width: fit-content;
+        margin: 8px 0 0 auto;
+        color: #8fefff;
+        text-decoration: none;
+        font-size: 12px;
+      }
+      button {
+        margin-top: 16px;
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid rgba(0, 229, 255, 0.75);
+        border-radius: 999px;
+        background: rgba(0, 229, 255, 0.12);
+        color: #00e5ff;
+        cursor: pointer;
+      }
+      a {
+        display: inline-block;
+        margin-top: 14px;
+        color: #8fefff;
+        text-decoration: none;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Login</h1>
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="Ade@gmail.com" />
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="••••••••" />
+      <a class="forgot-link" href="#">Forgotten password</a>
+      <button type="button">Sign In</button>
+      <a href="index.html">← Back to Home</a>
+    </main>
+  </body>
+</html>

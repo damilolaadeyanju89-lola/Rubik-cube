@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rubik Cube</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="logo" aria-label="Lolajane">LOLAJANE</div>
+    <div class="room-wall" aria-hidden="true"></div>
+    <div class="room-floor" aria-hidden="true"></div>
+    <div id="floating-tagline" class="floating-tagline" aria-hidden="true">Code, Motion And Interaction Unified to Define How Users Engage With a Web</div>
+    <div class="bg-progress" aria-hidden="true">
+      <span id="intro-trigger" class="bg-progress-line" data-label="Roll In" title="Play intro"></span>
+      <span class="bg-progress-line" data-label="Neon Glow"></span>
+      <span class="bg-progress-line" data-label="Scatter"></span>
+    </div>
+
+    <section class="scene-wrap">
+      <div id="scene" class="scene">
+        <div id="cube" class="cube"></div>
+      </div>
+    </section>
+
+    <div class="floor-btns">
+      <button class="floor-btn floor-btn--primary">Get Started</button>
+      <a href="login.html" class="floor-btn floor-btn--ghost">Login</a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
